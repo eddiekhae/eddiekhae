@@ -7,8 +7,8 @@
   <a href="https://www.linkedin.com/in/agyapong-edward-1b6a29248/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://eddiekhae.github.io/">
-    <<img src="https://shields.io" alt="Persoanl Website" />/>
+  <a href="https://eddiekhae.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Personal_Website-333333?style=for-the-badge&logo=googleearth&logoColor=white" alt="Personal Website" />
   </a>
 </p>
 
